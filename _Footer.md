@@ -1,0 +1,1 @@
+put the first code on top of index.js and the second code above where your client logins and then create a new file called `alive.js` and put the alive.js file code in there :D
