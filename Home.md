@@ -1,5 +1,13 @@
-# alive.js file code
+# First Code
+```js
+const keepAlive = require('./alive.js');
+````
+# Second code
+```js
+keepAlive();
 ```
+# alive.js file code
+```js
 const express = require('express');
 
 const server = express();
