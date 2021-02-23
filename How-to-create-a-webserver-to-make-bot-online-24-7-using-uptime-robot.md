@@ -1,7 +1,7 @@
 # First Code
 ```js
 const keepAlive = require('./alive.js');
-````
+```
 # Second code
 ```js
 keepAlive();
